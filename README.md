@@ -1,22 +1,7 @@
 # BookNest test automation
 
 Playwright and TypeScript tests for BookNest, a local bookstore with a UI and
-REST API. The application stores its data in memory and resets it when the
-server restarts. See the [project brief](final-project/README.md) and
-[grading criteria](final-project/GRADING.md) for the application rules and
-assignment requirements.
-
-## Setup
-
-Install Node.js and npm, then run these commands from the repository root:
-
-```powershell
-npm ci
-npx playwright install firefox
-```
-
-The Chrome project uses Google Chrome installed on the machine. If needed,
-install it with `npx playwright install chrome`. No separate database is needed.
+REST API. 
 
 ## Running tests
 
@@ -113,9 +98,9 @@ case with its expected error message.
 | C1  | Adding a book updates the cart badge.                                     |
 | D1  | Checkout confirms the ordered book and exact total.                       |
 | E1  | A placed order appears with its status and total.                         |
-| **  | The health endpoint returns its expected status and body.                 |
 | G2  | An admin-only request returns 401 without a token and 403 for a customer. |
 | G4  | An unknown book returns 404.                                              |
 | G5  | Registration, login and profile responses do not expose the password.     |
+| health-check  | The health endpoint returns its expected status and body.       |
 
 
