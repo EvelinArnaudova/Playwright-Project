@@ -1,0 +1,17 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.6",
+    "prettier": "3.10.2",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:chrome": "playwright test -c final-project --project=chrome",
+    "test:firefox": "playwright test -c final-project --project=firefox",
+    "start:final": "node final-project/app/server.mjs",
+    "test:final": "playwright test -c final-project",
+    "test:api": "playwright test -c final-project --project=api",
+    "prettier": "prettier --write \"final-project/**/*.ts\" \"!final-project/app/**\""
+  }
+}
